@@ -1,8 +1,19 @@
-// Save this file exactly as Main.java
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
-    }
+if (age >= 18) {
+    System.out.println("Adult");
+} else {
+    System.out.println("Minor");
+}
+
+if (age >= 18) {
+    System.out.println("Adult");
+} else {
+    System.out.println("Minor");
+}
+
+if (age >= 18) {
+    System.out.println("Adult");
+} else {
+    System.out.println("Minor");
 }
 
 // Save this file exactly as Main.java
@@ -10,19 +21,3 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
     }
-}
-
-// Save this file exactly as Main.java
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
-    }
-}
-
-// Save this file exactly as Main.java
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
-    }
-}
-
